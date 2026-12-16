@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Hrikesh Interiors</title>
+  <link rel="stylesheet" href="./style/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">HI</div>
+        <div>
+          <span class="brand-name">Hrikesh Interiors</span>
+          <span class="brand-sub">Gatthaghar, Bhaktapur, Nepal</span>
+        </div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Team</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects &amp; Clients</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Contact Hrikesh Interiors</h1>
+      <p>Let's design your dream space — reach out for residential, commercial, or turnkey interior solutions.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container grid-2">
+      <div class="card">
+        <h3>Get in Touch</h3>
+        <p style="margin-bottom:14px;">
+          Whether you are building a new home, renovating an office, or upgrading your interiors, Hrikesh Interiors is ready to assist.
+        </p>
+        <p><strong>Company:</strong> Hrikesh Interiors</p>
+        <p><strong>Location:</strong> Gatthaghar, Bhaktapur, Nepal</p>
+        <p><strong>Phone:</strong> +977-9856045674</p>
+        <p><strong>Email:</strong> neobce66@gmail.com</p>
+        <p><strong>Website:</strong> hrikeshinteriors.com.np</p>
+      </div>
+
+      <div class="card">
+        <h3>Send a Project Inquiry</h3>
+        <form id="inquiryForm">
+          <div>
+            <label for="name">Your Name</label>
+            <input id="name" type="text" required placeholder="Enter your full name" />
+          </div>
+          <div>
+            <label for="phone">Phone or Email</label>
+            <input id="phone" type="text" required placeholder="+977-... or email@example.com" />
+          </div>
+          <div>
+            <label for="service">Service Needed</label>
+            <select id="service">
+              <option>Residential Interior Design</option>
+              <option>Commercial &amp; Office Interior</option>
+              <option>Turnkey Project</option>
+              <option>Modular Kitchen &amp; Furniture</option>
+              <option>False Ceiling, Flooring &amp; Wall Décor</option>
+              <option>Electrical, HVAC, Networking or Truss/ACP</option>
+            </select>
+          </div>
+          <div>
+            <label for="details">Project Location &amp; Details</label>
+            <textarea id="details" placeholder="Tell us about your space, location, and timeline..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit Inquiry</button>
+          <div id="formSuccess" class="form-msg">Thank you! Your inquiry has been noted. You can also reach us directly at +977-9856045674 or neobce66@gmail.com.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container copyright">&copy; Hrikesh Interiors • Gatthaghar, Bhaktapur, Nepal</div>
+  </footer>
+  <script src="./script/script.js"></script>
+</body>
+</html>
